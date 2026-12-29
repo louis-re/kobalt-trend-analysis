@@ -23,8 +23,8 @@ From 2019-2022 Kobalt Tech saw $28.1M in revenue. Overall sales increased more t
 - **Revenue:** 2022 revenue fell by 46% to $5M, down $4.2M from the prior year. The decline was mainly driven by a 40% (-14,293) decrease in orders.
 - **AOV:** AOV fell by $24.67 (10%) in 2022 from the prior year. The decline was across all regions; LATAM had the largest percent decrease at 22%, meaning customers in the region are moving away from expensive products like laptops and monitors.
 - **Regions:** At 37%, North America (NA) saw the lowest decline in orders in 2022. However, since NA accounts for more than 50% of orders, it has the largest effect on the decline in revenue.
-- **Products:** 4 products account for 96% of revenue: Apple AirPods, Gaming Monitor, MacBook Air, and ThinkPad laptop. Customers order Apple AirPods more than any other product. Every product saw a decline in orders in 2022, with laptops falling the most.
-- **Loyalty program:** The loyalty program is strong and growing. Members account for 11,107 (51%) of orders in 2022, up 40% from 2019. Loyalty members have brought in 10% more revenue than non-members ($2.7M vs $2.2M).
+- **Products:** 4 products account for 95% of revenue: Apple AirPods, Gaming Monitor, MacBook Air, and ThinkPad laptop. Customers order Apple AirPods more than any other product. Every product saw a decline in orders in 2022, with laptops falling the most.
+- **Loyalty program:** The loyalty program is strong and growing. Members account for 11,107 (52%) of orders in 2022, this is up from 2019 when it accounted for only 12%. In 2022, loyalty members have brought in $2.7M in revenue.
 
 ## 2022 Insights Drill Down
 
